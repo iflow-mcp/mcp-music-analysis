@@ -1,6 +1,6 @@
 
 [project]
-name = "mcp-music-analysis"
+name = "iflow-mcp_mcp-music-analysis"
 version = "0.1.41"
 description = "\\A MCP server with music tools\\"
 readme = "README.md"
